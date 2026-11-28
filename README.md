@@ -109,21 +109,21 @@ These numbers are the same in Python, SQL Server and Power BI.
 
 **1. Sales peak every October and the business is growing.**
 October 2025 was the best month at ₹8.31 lakh, while February 2024 was the lowest at ₹3.20 lakh, so the best month earns about 2.6 times the worst. The three months from October to December bring in 33.9% of all revenue. Yearly revenue grew from ₹55.23 lakh in 2024 to ₹62.24 lakh in 2025, which is 12.7% growth.
-*Recommendation:* Plan stock, discounts and delivery staff before October, and use offers to lift the slow months from February to June.
+*Recommendation:* Firstly focus on staff before October for the 3 to 4 month and Secondly Promote the product for feb to june range.  
 
 **2. Three categories bring in 78% of revenue.**
 Electronics earns the most at ₹38.28 lakh (32.6%). Home & Kitchen (23.4%) and Fashion (22.0%) follow. Books & Stationery earns the least at ₹3.24 lakh (2.8%).
-*Recommendation:* Focus inventory and marketing on the top three categories, and review whether Books & Stationery needs a different approach.
+*Recommendation:* Firstly Improve the production of top three category and secondly change the strategy for the bottom three category.
 
 **3. Two states bring in over a third of revenue.**
 Maharashtra earns the most at ₹23.86 lakh (20.3%), followed by Karnataka (15.4%). Together they make up 35.7% of revenue. Kerala earns the least at ₹6.58 lakh (5.6%).
-*Recommendation:* Put more marketing budget into the top states, and test offers in weaker states like Kerala and West Bengal.
+*Recommendation:* Improve the focus point, put more budget in top city and give the offer to weaker city like kerala. 
 
 **4. Late deliveries get lower reviews.**
 Late orders average **3.53** stars, while on-time orders average **4.30**, a gap of 0.77 points (about 18%). About 1 in 4 delivered orders (1,137 of 4,508, or 25.2%) arrived late.
-*Recommendation:* Improve delivery speed in the regions with the most late orders, since late delivery clearly hurts customer satisfaction.
+*Recommendation:* Focusing on delivery time because that affect the customer satisfaction.  
 
-**5. About 1 in 10 orders does not end in a sale.**
+**5. Cancellations and returns affect 9.84% of all orders.**
 231 orders were cancelled (4.62%) and 261 were returned (5.22%). In total, 492 orders (9.84%) did not complete successfully.
 *Recommendation:* Find out which categories and states have the most returns and cancellations, and fix the main causes first.
 
